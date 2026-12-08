@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">پشکنەری بەڵگەنامە</string>
+    <string name="scan_new">پشکنینی بەڵگەنامە</string>
+    <string name="empty_title">هێشتا هیچ بەڵگەنامەیەک پشکنین نەکراوە</string>
+    <string name="empty_subtitle">کرتە لە دوگمەی خوارەوە بکە بۆ وێنەگرتنی کاغەز یان بەڵگەنامە و گۆڕینی بۆ PDF.</string>
+    <string name="pages_count">%d پەڕە</string>
+    <string name="page_single">١ پەڕە</string>
+    <string name="share_pdf">هاوبەشکردنی PDF</string>
+    <string name="open_pdf">کردنەوە</string>
+    <string name="delete_scan">سڕینەوە</string>
+    <string name="language_menu">زمان</string>
+    <string name="scan_error">پشکنین سەرکەوتوو نەبوو: %s</string>
+    <string name="no_pdf_viewer">هیچ بەرنامەیەک بۆ کردنەوەی PDF لەسەر ئەم ئامێرە نییە.</string>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ماسح المستندات</string>
+    <string name="scan_new">مسح مستند جديد</string>
+    <string name="empty_title">لا توجد مستندات ممسوحة بعد</string>
+    <string name="empty_subtitle">اضغط على الزر بالأسفل لتصوير أي ورقة أو مستند وتحويله إلى ملف PDF نقي.</string>
+    <string name="pages_count">%d صفحات</string>
+    <string name="page_single">صفحة واحدة</string>
+    <string name="share_pdf">مشاركة PDF</string>
+    <string name="open_pdf">فتح</string>
+    <string name="delete_scan">حذف</string>
+    <string name="language_menu">اللغة</string>
+    <string name="scan_error">تعذر إكمال المسح الضوئي: %s</string>
+    <string name="no_pdf_viewer">لا يوجد تطبيق لفتح ملفات PDF على هذا الجهاز.</string>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DocScanner</string>
+    <string name="scan_new">Scan Document</string>
+    <string name="empty_title">No scanned documents yet</string>
+    <string name="empty_subtitle">Tap the button below to capture a paper or document and convert it into a clean PDF.</string>
+    <string name="pages_count">%d pages</string>
+    <string name="page_single">1 page</string>
+    <string name="share_pdf">Share PDF</string>
+    <string name="open_pdf">Open</string>
+    <string name="delete_scan">Delete</string>
+    <string name="language_menu">Language</string>
+    <string name="scan_error">Could not complete scan: %s</string>
+    <string name="no_pdf_viewer">No PDF viewer app found on this device.</string>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DocScanner</string>
+    <string name="scan_new">Numériser un document</string>
+    <string name="empty_title">Aucun document numérisé</string>
+    <string name="empty_subtitle">Appuyez sur le bouton ci-dessous pour photographier une page et la convertir en PDF.</string>
+    <string name="pages_count">%d pages</string>
+    <string name="page_single">1 page</string>
+    <string name="share_pdf">Partager PDF</string>
+    <string name="open_pdf">Ouvrir</string>
+    <string name="delete_scan">Supprimer</string>
+    <string name="language_menu">Langue</string>
+    <string name="scan_error">Impossible de terminer la numérisation : %s</string>
+    <string name="no_pdf_viewer">Aucune application de lecture PDF trouvée.</string>
+</resources>
