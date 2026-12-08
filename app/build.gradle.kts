@@ -14,6 +14,7 @@ android {
         targetSdk = 35
         versionCode = 1
         versionName = "1.0"
+        resourceConfigurations += listOf("en", "ar", "ckb", "fr", "de")
     }
 
     buildTypes {
@@ -37,10 +38,6 @@ android {
 
     buildFeatures {
         compose = true
-    }
-
-    androidResources {
-        localeFilters += listOf("en", "ar", "ckb", "fr", "de")
     }
 }
 
