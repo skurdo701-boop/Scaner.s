@@ -1,0 +1,2 @@
+# Scaner.s
+Document scanner
